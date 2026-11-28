@@ -1103,3 +1103,86 @@ a, button {
         margin-top: 4px;
     }
 }
+
+
+/* ZOOM INTERATIVO DOS RESULTADOS */
+.cilios-zoom-aviso {
+    text-align: center;
+    color: #806344;
+    font-size: 13px;
+    margin: -12px 0 20px;
+    letter-spacing: .2px;
+}
+
+.cilios-resultados .cilio-foto {
+    cursor: zoom-in;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.cilios-resultados .cilio-foto:focus-visible {
+    outline: 2px solid #B99A76;
+    outline-offset: 4px;
+}
+
+.cilios-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: rgba(20, 14, 13, .94);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .25s ease, visibility .25s ease;
+}
+
+.cilios-lightbox.aberto {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cilios-lightbox img {
+    display: block;
+    max-width: 94vw;
+    max-height: 86vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 12px 50px rgba(0,0,0,.35);
+}
+
+.cilios-lightbox-fechar {
+    position: absolute;
+    top: max(18px, env(safe-area-inset-top));
+    right: max(18px, env(safe-area-inset-right));
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 50%;
+    background: rgba(255,255,255,.12);
+    color: #fff;
+    font-size: 27px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .cilios-zoom-aviso {
+        font-size: 12px;
+        margin-bottom: 16px;
+    }
+
+    .cilios-lightbox {
+        padding: 12px;
+    }
+
+    .cilios-lightbox img {
+        max-width: 96vw;
+        max-height: 82vh;
+    }
+}
