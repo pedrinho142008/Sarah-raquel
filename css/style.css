@@ -327,3 +327,467 @@ html{background:var(--bg)}
     aspect-ratio:7/5;
   }
 }
+
+/* REMOVE DESTAQUE AZUL DE TOQUE NO ANDROID */
+html,
+body,
+*,
+*::before,
+*::after {
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+a,
+button,
+[role="button"],
+[role="tab"],
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent !important;
+  -webkit-focus-ring-color: transparent !important;
+}
+
+a:active,
+button:active,
+[role="button"]:active,
+[role="tab"]:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible),
+[role="button"]:focus:not(:focus-visible),
+[role="tab"]:focus:not(:focus-visible) {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+
+/* CORREÇÃO FORÇADA DO FLASH AZUL */
+html, body, * {
+  -webkit-tap-highlight-color: rgba(0,0,0,0) !important;
+  tap-highlight-color: transparent !important;
+}
+
+*:focus {
+  outline: 0 !important;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--gold2) !important;
+  outline-offset: 3px;
+}
+
+button,
+a,
+input,
+select,
+textarea,
+[onclick],
+[role="button"],
+[role="tab"] {
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+button:active,
+a:active,
+[onclick]:active,
+[role="button"]:active,
+[role="tab"]:active {
+  background-color: transparent;
+  outline: none !important;
+}
+
+
+/* ==========================================
+   SARAH RAQUEL - IDENTIDADE DOURADO E ROSE
+   ========================================== */
+
+:root {
+  --gold: #A78962;
+  --gold2: #806344;
+  --rose: #D5AAA3;
+  --pink: #D5AAA3;
+  --cream: #F8F1EB;
+  --dark: #49372F;
+  --white: #FFFCF9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #F8F1EB !important;
+  color: #59463A !important;
+}
+
+/* Seleção de texto */
+::selection {
+  background: #D5AAA3 !important;
+  color: #49372F !important;
+}
+
+/* Navegação */
+.nav {
+  background: rgba(248, 241, 235, .96) !important;
+  border-bottom: 1px solid rgba(167, 137, 98, .25) !important;
+}
+
+.nav.scrolled {
+  background: rgba(248, 241, 235, .98) !important;
+  box-shadow: 0 5px 25px rgba(104, 75, 53, .09) !important;
+}
+
+.logo,
+.logo span {
+  color: #806344 !important;
+}
+
+.logo small {
+  color: #A78962 !important;
+}
+
+#menu a {
+  color: #745C49 !important;
+}
+
+#menu a:hover,
+#menu a.on {
+  color: #A78962 !important;
+}
+
+/* Botões */
+.btn {
+  background: linear-gradient(135deg, #D6B99C, #A78962) !important;
+  color: #fffaf5 !important;
+  border: 1px solid #C5A47E !important;
+  box-shadow: 0 5px 18px rgba(139, 118, 89, .19) !important;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #B99A76, #806344) !important;
+  box-shadow: 0 8px 24px rgba(139, 118, 89, .27) !important;
+}
+
+.btn.ghost {
+  background: transparent !important;
+  color: #8B7659 !important;
+  border: 1px solid #B99A76 !important;
+  box-shadow: none !important;
+}
+
+.btn.ghost:hover {
+  background: #EDE0D5 !important;
+}
+
+/* Hero */
+.hero {
+  background:
+    radial-gradient(ellipse at 85% 20%, rgba(213,170,163,.22), transparent 45%),
+    linear-gradient(135deg, #F8F1EB, #F1E4DA) !important;
+}
+
+.eyebrow {
+  color: #A78962 !important;
+}
+
+.hero h1,
+.ttl,
+.hero h1 em {
+  color: #74583F !important;
+}
+
+.hero h1 em,
+.ttl em {
+  color: #B58B7C !important;
+}
+
+.hero p,
+.lead,
+.sub {
+  color: #806D5D !important;
+}
+
+.feats li i {
+  color: #A78962 !important;
+}
+
+.ring {
+  border-color: #C9A982 !important;
+}
+
+.seal {
+  background: linear-gradient(135deg, #D8BDA3, #A78962) !important;
+  color: #fffaf5 !important;
+}
+
+/* Seções */
+.sec {
+  background: #F8F1EB !important;
+}
+
+.sec.alt {
+  background: linear-gradient(135deg, #F1E5DC, #F8F1EB) !important;
+}
+
+.head .ttl {
+  color: #74583F !important;
+}
+
+.head .eyebrow {
+  color: #A78962 !important;
+}
+
+/* Cards de serviços */
+.card {
+  background: #FFFCF9 !important;
+  border: 1px solid rgba(167, 137, 98, .27) !important;
+  box-shadow: 0 8px 25px rgba(105, 78, 58, .06) !important;
+}
+
+.card:hover {
+  border-color: #C5A47E !important;
+  box-shadow: 0 12px 30px rgba(139, 118, 89, .14) !important;
+}
+
+.card i,
+.card b {
+  color: #A78962 !important;
+}
+
+.card h3 {
+  color: #74583F !important;
+}
+
+.card p {
+  color: #8A7769 !important;
+}
+
+/* Combos */
+.combo {
+  background: linear-gradient(155deg, #FFFCF9, #F1E4DA) !important;
+  border: 1px solid #D6B99C !important;
+  box-shadow: 0 10px 30px rgba(105, 78, 58, .08) !important;
+}
+
+.combo h3 {
+  color: #74583F !important;
+}
+
+.combo .tag {
+  background: linear-gradient(135deg, #D6B99C, #A78962) !important;
+  color: #fff !important;
+}
+
+.combo .price {
+  color: #96764F !important;
+}
+
+.check li::before {
+  color: #B58B7C !important;
+}
+
+/* Abas */
+.tabs {
+  border-bottom-color: #DCC8B7 !important;
+}
+
+.tabs button {
+  color: #806D5D !important;
+}
+
+.tabs button.on,
+.tabs button:hover {
+  color: #96764F !important;
+  border-bottom-color: #B99A76 !important;
+}
+
+/* Painéis */
+.panel {
+  background: #FFFCF9 !important;
+  border: 1px solid rgba(167, 137, 98, .25) !important;
+  box-shadow: 0 10px 30px rgba(105, 78, 58, .06) !important;
+}
+
+.panel h3 {
+  color: #74583F !important;
+}
+
+.panel h3 em {
+  color: #B58B7C !important;
+}
+
+.panel .only b {
+  color: #96764F !important;
+}
+
+.more {
+  color: #A78962 !important;
+}
+
+/* Fotos e resultados */
+.ba figure {
+  background: #FFFCF9 !important;
+  border: 1px solid #D6B99C !important;
+}
+
+.ba figcaption {
+  color: #806344 !important;
+}
+
+.note {
+  color: #907C6C !important;
+}
+
+/* Especialista */
+.expert {
+  background: linear-gradient(135deg, #F1E4DA, #FFFCF9) !important;
+  border: 1px solid rgba(167, 137, 98, .3) !important;
+}
+
+.expert h3 {
+  color: #806344 !important;
+}
+
+.expert .role {
+  color: #B58B7C !important;
+}
+
+/* Localização e mapa */
+.where-info {
+  background: #F1E4DA !important;
+  border: 1px solid rgba(167, 137, 98, .25) !important;
+}
+
+.spot i,
+.place i {
+  color: #A78962 !important;
+}
+
+.spot,
+.place {
+  color: #806D5D !important;
+}
+
+.spot b,
+.place b {
+  color: #74583F !important;
+}
+
+.map {
+  border: 2px solid #C5A47E !important;
+  box-shadow: 0 8px 25px rgba(105, 78, 58, .12) !important;
+}
+
+/* Contato */
+.cta {
+  background: linear-gradient(135deg, #F1E4DA, #F8F1EB) !important;
+  border: 1px solid rgba(167, 137, 98, .22) !important;
+}
+
+.cta h2 {
+  color: #74583F !important;
+}
+
+.cta h2 em {
+  color: #B58B7C !important;
+}
+
+.phones a,
+.insta a {
+  color: #806344 !important;
+}
+
+.form {
+  background: #FFFCF9 !important;
+  border: 1px solid rgba(167, 137, 98, .3) !important;
+  box-shadow: 0 12px 35px rgba(105, 78, 58, .08) !important;
+}
+
+.form h3 {
+  color: #806344 !important;
+}
+
+.form input,
+.form select,
+.form textarea {
+  background: #FBF6F1 !important;
+  color: #59463A !important;
+  border: 1px solid #DDC9B8 !important;
+}
+
+.form input:focus,
+.form select:focus,
+.form textarea:focus {
+  border-color: #B99A76 !important;
+  box-shadow: 0 0 0 3px rgba(213, 170, 163, .18) !important;
+}
+
+/* Rodapé */
+.foot {
+  background: linear-gradient(135deg, #49372F, #624B3C) !important;
+  color: #F8EEE5 !important;
+  border-top: 2px solid #B99A76 !important;
+}
+
+.foot .logo,
+.foot .logo span,
+.foot p,
+.foot .lk a {
+  color: #F1E4DA !important;
+}
+
+.foot .logo small,
+.foot .lk h5 {
+  color: #D6B99C !important;
+}
+
+.foot .lk a:hover {
+  color: #D5AAA3 !important;
+}
+
+.copy {
+  border-top-color: rgba(214, 185, 156, .25) !important;
+  color: #DCC8B7 !important;
+}
+
+/* WhatsApp flutuante */
+.wa-float {
+  background: linear-gradient(135deg, #D6B99C, #A78962) !important;
+  color: #fff !important;
+  box-shadow: 0 6px 22px rgba(139, 118, 89, .3) !important;
+}
+
+/* Menu mobile */
+.burger {
+  color: #806344 !important;
+}
+
+@media (max-width: 960px) {
+  #menu {
+    background: #F8F1EB !important;
+    border-top: 1px solid #DCC8B7 !important;
+  }
+
+  #menu a {
+    color: #74583F !important;
+  }
+}
+
+/* Lightbox */
+.lb {
+  background: rgba(48, 34, 27, .96) !important;
+}
+
+.lb button {
+  color: #E8D1B9 !important;
+}
+
+/* Animações sem alterar o funcionamento */
+a, button {
+  -webkit-tap-highlight-color: transparent;
+}
+
